@@ -1,0 +1,144 @@
+---
+engine: markdown
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 1.4cm
+      y: 1.2cm
+    fontsize: 8.6pt
+    mainfont: "Source Sans Pro"
+    keep-typ: false
+---
+
+{{< include ../_summary-styles.qmd >}}
+
+```{=typst}
+#summary-header(15, "Exam & Story Telling", "December 2, 2026")
+#show: rest => columns(2, rest)
+```
+
+# Why tell a story?
+
+Finding the answer is half the job. The other half is getting an audience to
+*care* about it, understand it, and remember it. A pile of charts doesn't do
+that; a story does.
+
+> A story is a set of observations, facts, or events that are presented in a
+> specific order such that they create an **emotional reaction** in the
+> audience. (Claus Wilke, *Fundamentals of Data Visualization*, ch. 29)
+
+A story has a **shape**. Freytag's pyramid describes it: exposition, rising
+action, climax, falling action, resolution. Your conjoint project has the same
+shape.
+
+| Story beat | In your project |
+|------------|-----------------|
+| Exposition | The product, the market, and the design question |
+| Rising action | The survey and the data, and what complicates the answer |
+| Climax | Your key finding (which attributes drive choice, WTP) |
+| Resolution | The design recommendation that follows |
+
+# Telling a story with charts
+
+A single static chart will rarely tell an entire story. Use a sequence.
+
+| Technique | What it does |
+|-----------|--------------|
+| **Layers** | Add one element per slide to build tension and give context |
+| **Animation** | Reveal change over time, one step at a time |
+| **Charts for the generals** | Keep the first chart simple enough for a busy decision-maker |
+| **Build up to complex** | Start simple, then add variables until the full figure makes sense |
+| **Consistent, not repetitive** | Reuse colors and layout, but don't show the same chart six times |
+
+```{=typst}
+#keypoint[
+  *Size should match importance.* Hitchcock's rule: the size of any object in
+  your frame should be proportional to its importance to the story at that
+  moment. For a slide, that means the main point is big and everything else is
+  smaller.
+]
+```
+
+# Designing slides
+
+## Make the main point impossible to miss
+
+- **Put the main point at the top** as the title, in a big font. Ask "so what?"
+  of every chart, then write the answer as the title. "Except for Tesla, EV
+  adoption is flat" beats "EV sales by year."
+- **One slide, one idea.** Break up main points across multiple slides.
+- **Number your slides**, so the audience can ask about slide 12.
+- **Cut slide junk:** logos, borders, and decoration that carry no information.
+
+## Type and color
+
+| Element | Guideline |
+|---------|-----------|
+| Titles | Larger than 40pt |
+| All other text | Larger than 24pt |
+| Footer | The one exception: small text is fine |
+| Body text | Sans-serif |
+| Quotes | Italic serif works |
+| Fonts to avoid | Comic Sans and Papyrus (they look amateurish) |
+
+- Consider a **light background** (tan or gray) rather than stark white.
+- Use **high contrast** between text and background. Dark on light and light on
+  dark both work. Yellow on white and blue on black are unreadable.
+- Put fine print (data source, your name) in a small **footer**. In person, a
+  one or two page **handout** helps the audience remember your main points.
+
+# Giving a talk
+
+The first words matter most. Three ways to start, strongest first:
+
+1. **A story about people.** "Whenever I talk with people about electric cars,
+   they usually ask about Tesla..."
+2. **A shocking factoid.** "50% of the world's EVs are made by Chinese
+   automakers."
+3. **A question that matters to the audience.** "What's the current federal
+   subsidy for buying an electric car in the US?"
+
+Draft your opening for your own project before Dec 9, and say it out loud.
+
+# The final exam
+
+The exam is 60 minutes, on paper, and you may use **one cheat sheet** (8.5x11,
+both sides), which you turn in with the exam. No other notes, calculators,
+computers, or phones. It counts for **10%** of your grade.
+
+| Part | What it asks |
+|------|--------------|
+| Review an AI-written analysis | Which claims are right and which are wrong? |
+| Experiment design | Concepts behind designing a conjoint survey |
+| Utility models | Reading and interpreting model coefficients |
+| Maximum likelihood | How models are estimated from choice data |
+| WTP and simulation | Computing WTP and simulating market shares |
+
+The point of the exam is to show you can read a set of model results and say
+something *true* about them, which is the skill you need to supervise an AI
+assistant.
+
+# Before next class
+
+Next class is **Dec 9**, the final presentations.
+
+| Deliverable | Due | Weight |
+|-------------|-----|--------|
+| [Final Analysis report](https://madd.seas.gwu.edu/2026-Fall/project/6-final-analysis.html) | Dec 6 | 15% |
+| [Final Presentation slides](https://madd.seas.gwu.edu/2026-Fall/project/7-final-presentation.html) | Dec 8 | 5% |
+
+- **Presentations** are in person on Dec 9, 2:30 to 5:00pm in SEH B1270
+  (Lehman Auditorium). Each team gets 10 minutes, strictly, and every member
+  presents at least one slide.
+- **Push your slides** to your team repo by Dec 8 (any team member can push).
+- **Final report checklist:** read the prompt carefully, include a copy of your
+  data, use a theme, and run `spelling::spell_check_files("report.qmd")`.
+
+You should be able to:
+
+- Map your project onto Freytag's pyramid.
+- Pick a technique (layers, animation) for a chart sequence.
+- Apply Hitchcock's rule to a slide.
+- Choose fonts, sizes, and colors that stay readable from the back of the room.
+- Open a talk with a story, a factoid, or a question.

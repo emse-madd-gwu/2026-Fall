@@ -3,7 +3,7 @@ title: "Exam & Story Telling"
 subtitle: "EMSE 6035: Marketing Analytics for Design Decisions"
 author: "John Paul Helveston"
 institute: "The George Washington University | EMSE"
-week: 14
+week: 15
 displaydate: December 02, 2026
 format: 
   lexis-revealjs:
@@ -24,7 +24,6 @@ execute:
 #| include: false
 
 agenda_items <- c(
-  "Exam solutions",
   "Telling a story",
   "Designing slides",
   "Giving a talk",
@@ -34,34 +33,30 @@ agenda_items <- c(
 
 ---
 
-```{r}
-#| echo: false
-#| output: asis
-agenda(0)
-```
+{{< inverse >}}
+
+# Final Exam
+
+::: {.col width=40}
+
+## Rules:
+
+- Work alone; no outside help of any kind is allowed.
+- You may use your one cheat sheet (8.5x11, both sides). Turn it in with your exam.
+- No other notes, no calculators, no computers, no phones.
+
+:::
+
+::: {.col width=60}
+<br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/d12eiB2DMyI?si=rt1zkb29aKr8FIgN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+:::
 
 ---
 
-```{r}
-#| echo: false
-#| output: asis
-agenda(1)
-```
-
----
-
-# Final Presentation
-
-## - In class, 12/10 (3:30pm - 5:30pm)
-
-## - 10 minutes (strict)
-
-## - Slides due in Blackboard by midnight on 12/08 (one team member submit)
-
----
-
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # Download [this cheetsheet](https://github.com/emse-madd-gwu/2026-Fall/raw/main/content/cheatsheet-storytelling.pdf) for today's content
 
@@ -69,127 +64,124 @@ agenda(1)
 
 ```{r}
 #| echo: false
-#| output: asis
-agenda(2)
+#| results: asis
+
+agenda(0)
+```
+
+---
+
+```{r}
+#| echo: false
+#| results: asis
+
+agenda(1)
 ```
 
 ---
 
 {{< inverse >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
-# What is a story?
+# [What is a story?]{.font150}
 
 ---
 
 {{< middle >}}
 
-> ### A story is a set of observations, facts, or events...that are presented in a specific order such that they create an<br>**emotional reaction** in the audience.<br><br>- Clause O. Wilke (2019), Chp. 29
+> ### A story is a set of observations, facts, or events <br>that are presented in a specific order<br>such that they create an **emotional reaction**<br>in the audience.</br></br>- Clause O. Wilke (2019), Chp. 29
 
 ---
 
-{{< bg-color "#ffffff" >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
+{{< bg-color "#fff" >}}
 
-<br>
-<center>
-<img src="images/kv-01.png" width=1060>
-</center>
+</br>
+
+![](images/kv-01.png){width="1060"}
 
 [source](https://sivers.org/drama)
 
 ---
 
-{{< bg-color "#ffffff" >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
+{{< bg-color "#fff" >}}
 
-<br>
-<center>
-<img src="images/kv-02.png" width=990>
-</center>
+</br>
+
+![](images/kv-02.png){width="990"}
 
 [source](https://sivers.org/drama)
 
 ---
 
-{{< bg-color "#ffffff" >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
+{{< bg-color "#fff" >}}
 
-<br>
-<center>
-<img src="images/kv-03.png" width=1060>
-</center>
+</br>
+
+![](images/kv-03.png){width="1060"}
 
 [source](https://sivers.org/drama)
 
 ---
 
-{{< bg-color "#000000" >}}
 {{< inverse >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
+{{< bg-color "#000" >}}
 
 ## [Freytag's Pyramid](https://en.wikipedia.org/wiki/Gustav_Freytag)
 
-<center>
-<img src="images/freytag_pyramid.png" width=1060>
-</center>
+![](images/freytag_pyramid.png){width="1060"}
 
 ---
 
-{{< bg-color "#ffffff" >}}
 {{< center >}}
+{{< bg-color "#fff" >}}
 
 ## Freytag's Pyramid: **[King Kong](https://en.wikipedia.org/wiki/King_Kong)**
 
-<center>
-<img src="images/freytag_pyramid_king_kong.jpg" width=1190>
-</center>
+![](images/freytag_pyramid_king_kong.jpg){width="1190"}
 
 [source](http://writinghorrorfiction.blogspot.com/2011/03/putting-freytags-pyramid-to-use-in.html)
 
 ---
 
-{{< bg-color "#ffffff" >}}
 {{< center >}}
+{{< bg-color "#fff" >}}
 
 ## Freytag's Pyramid: **Research Project**
 
-<center>
-<img src="images/freytag_pyramid_research.png" width=1320>
-</center>
+![](images/freytag_pyramid_research.png){width="1320"}
 
 ---
 
-{{< bg-color "#ffffff" >}}
 {{< center >}}
+{{< bg-color "#fff" >}}
 
 ## Freytag's Pyramid: **Research Project**
 
-<center>
-<img src="images/freytag_pyramid_research_labeled.png" width=1320>
-</center>
+![](images/freytag_pyramid_research_labeled.png){width="1320"}
 
 ---
 
 {{< middle >}}
 
-> ### "A single (static) visualization will rarely tell an entire story"<br><br>- Clause O. Wilke (2019), Chp. 29
+> ### "A single (static) visualization will rarely tell an entire story"</br></br>- Clause O. Wilke (2019), Chp. 29
 
 ---
 
-{{< bg-color "#ffffff" >}}
 {{< center >}}
+{{< bg-color "#fff" >}}
 
 ## Freytag's Pyramid: **Research Project**
 
-<center>
-<img src="images/freytag_pyramid_research_charts.png" width=1320>
-</center>
+![](images/freytag_pyramid_research_charts.png){width="1320"}
 
 ---
 
@@ -199,9 +191,7 @@ agenda(2)
 
 . . .
 
-<center>
-<img src="images/pevSales1.png" width=1190>
-</center>
+![](images/pevSales1.png){width="1190"}
 
 ---
 
@@ -209,9 +199,7 @@ agenda(2)
 
 ## Use **layers** to build tension / provide context
 
-<center>
-<img src="images/pevSales2.png" width=1190>
-</center>
+![](images/pevSales2.png){width="1190"}
 
 ---
 
@@ -219,9 +207,7 @@ agenda(2)
 
 ## Use **layers** to build tension / provide context
 
-<center>
-<img src="images/pevSales3.png" width=1190>
-</center>
+![](images/pevSales3.png){width="1190"}
 
 ---
 
@@ -229,9 +215,7 @@ agenda(2)
 
 ## Use **animation** to build tension / provide context
 
-<center>
-<img src="images/unemployment_chart_vox.jpg" width=1190>
-</center>
+![](images/unemployment_chart_vox.jpg){width="1190"}
 
 [source](https://www.vox.com/2020/4/2/21203850/unemployment-initial-claims-march-28)
 
@@ -241,9 +225,7 @@ agenda(2)
 
 ## Use **animation** to build tension / provide context
 
-<center>
-<img width="630" src="images/unemployment_chart.gif">
-</center>
+![](images/unemployment_chart.gif){width="630" .nostretch}
 
 [source](https://twitter.com/maoam_guy/status/1245887052027232256)
 
@@ -256,9 +238,7 @@ agenda(2)
 
 . . .
 
-<center>
-<img src="images/wilke-generals-1.png" width=930>
-</center>
+![](images/wilke-generals-1.png){width="930"}
 
 [source](https://serialmentor.com/dataviz/telling-a-story.html#make-a-figure-for-the-generals)
 
@@ -270,23 +250,15 @@ agenda(2)
 ### (i.e. keep it simple)
 
 ::: {.col}
-
-<center>
-<img src="images/wilke-generals-2.png">
-</center>
+![](images/wilke-generals-2.png)
 
 [source](https://serialmentor.com/dataviz/telling-a-story.html#make-a-figure-for-the-generals)
-
 :::
 
 ::: {.col .fragment}
-
-<center>
-<img src="images/wilke-generals-3.png">
-</center>
+![](images/wilke-generals-3.png)
 
 [source](https://serialmentor.com/dataviz/telling-a-story.html#make-a-figure-for-the-generals)
-
 :::
 
 ---
@@ -297,9 +269,7 @@ agenda(2)
 
 . . .
 
-<center>
-<img src="images/wilke-complex-1.png" width=530>
-</center>
+![](images/wilke-complex-1.png){width="530"}
 
 [source](https://serialmentor.com/dataviz/telling-a-story.html#build-up-towards-complex-figures)
 
@@ -309,59 +279,45 @@ agenda(2)
 
 # Build up towards complex figures
 
-<center>
-<img src="images/wilke-complex-2.png" width=1440>
-</center>
+![](images/wilke-complex-2.png){width="1440"}
 
 [source](https://serialmentor.com/dataviz/telling-a-story.html#build-up-towards-complex-figures)
 
 ---
 
 {{< center >}}
+{{< tight >}}
 
 ## Be consistent, but don't be repetitive
 
-. . .
+::: {.col .fragment}
+![](images/wilke-repetitive-1.png){width="660"}
 
-::: {.col}
-
-<center>
-<img src="images/wilke-repetitive-1.png" width=660>
-</center>
-
-[source](https://serialmentor.com/dataviz/telling-a-story.html#be-consistent-but-dont-be-repetitive)
-
+[source](https://clauswilke.com/dataviz/telling-a-story.html#be-consistent-but-dont-be-repetitive)
 :::
 
 ::: {.col .fragment}
-
-<center>
-<img src="images/wilke-repetitive-2.png" width=660>
-</center>
-
-[source](https://serialmentor.com/dataviz/telling-a-story.html#be-consistent-but-dont-be-repetitive)
-
+![](images/wilke-repetitive-2.png){width="660"}
 :::
 
 ---
 
 ```{r}
 #| echo: false
-#| output: asis
-agenda(3)
+#| results: asis
+
+agenda(2)
 ```
 
 ---
 
 {{< inverse >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # Hitchcock's rule
 
-<center>
-<img src="images/Visual-Storytelling-Rules-The-Hitchcock-Rule-1.png" width=1190>
-</center>
+![](images/Visual-Storytelling-Rules-The-Hitchcock-Rule-1.png){width="1190"}
 
 ---
 
@@ -385,11 +341,11 @@ agenda(3)
 
 ...and finally you will read this
 
-<br><br>
-<div style='font-size: 70pt; text-align: center;'>You will read this first</div>
+<br><br><br>
+<div style='font-size: 90pt; text-align: center;'>You will read this first</div>
 
 <br><br>
-<div style='font-size: 40pt; text-align: center;'>and then you will read this</div>
+<div style='font-size: 50pt; text-align: center;'>and then you will read this</div>
 
 ---
 
@@ -397,8 +353,8 @@ agenda(3)
 
 # Put main point at top and use big font size!
 
-<br>
-<br>
+</br>
+</br>
 
 (see Stephanie Evergreen's blog post ["So What?"](https://stephanieevergreen.com/so-what/))
 
@@ -406,11 +362,9 @@ agenda(3)
 
 {{< center >}}
 
-# Except for Tesla, EV adoption in the U.S. is **flat**
+# [Except for Tesla, EV adoption in the U.S. is **flat**]{.font90}
 
-<center>
-<img src="images/pevSales3.png" width=1190>
-</center>
+![](images/pevSales3.png){width="1190"}
 
 ---
 
@@ -418,9 +372,7 @@ agenda(3)
 
 # Tesla's Model 3 is a Game Changer for EVs
 
-<center>
-<img src="images/pevSales3.png" width=1190>
-</center>
+![](images/pevSales3.png){width="1190"}
 
 ---
 
@@ -441,24 +393,16 @@ agenda(3)
 
 # Fonts matter
 
-::: {.col}
-
-<center>
-<img src="images/fonts_matter_fast_taco.jpg" width=710>
-</center>
+::: {.col .center}
+![](images/fonts_matter_fast_taco.jpg){width="710"}
 
 "Fast Taco"
-
 :::
 
-::: {.col}
-
-<center>
-<img src="images/fonts_matter_megaflicks.jpg" width=710>
-</center>
+::: {.col .center}
+![](images/fonts_matter_megaflicks.jpg){width="710"}
 
 "Mega Flicks"
-
 :::
 
 ---
@@ -467,41 +411,33 @@ agenda(3)
 {{< center >}}
 {{< middle >}}
 
-<center>
-<img src="images/fonts_matter.jpg" width=790>
-</center>
+![](images/fonts_matter.jpg){width="790"}
 
 ---
 
-# [[_Fonts Matter_]{.red}]{.center}
+# [_Fonts matter_]{.red .center}
 
-<br><br>
+</br></br>
 
 . . .
 
-::: {.col}
-
-<center>
-<div style="font-size: 24pt;">
+::: {.col .center}
+<div style="font-size: 32pt;">
 San-serif fonts for most text
 </div>
-</center>
-
 :::
 
 ::: {.col}
-
-<div style="font-size:24pt; font-style:italic; font-family: serif;">
+<div style="font-size:32pt; font-style:italic; font-family: serif;">
 "Italic, serif fonts for quotes"
 </div>
-<br>- Prof. Helveston
-
+</br>- Prof. Helveston
 :::
 
 ---
 
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # Consider using a light-colored background<br>(tan / gray)
 
@@ -509,56 +445,40 @@ San-serif fonts for most text
 
 {{< center >}}
 
-# Use high contrast between font and background color
+# Use high contrast between<br>font and background color
 
-<br>
+</br>
 
-::: {.col}
-
-<center>
-<div style="background-color: #FFF; padding: 50px; margin: 0px; width: 300px; font-size: 28pt;">
+::: {.col .center}
+<div style="background-color: #FFF; padding: 50px; margin: 0 auto; width: 300px; font-size: 28pt;">
 Dark text on a light background works well
 </div>
-</center>
-
 :::
 
-::: {.col}
-
-<center>
-<div style="background-color: #000; color: #FFF; padding: 50px; margin: 0px; width: 300px; font-size: 28pt;">
+::: {.col .center}
+<div style="background-color: #000; color: #FFF; padding: 50px; margin: 0 auto; width: 300px; font-size: 28pt;">
 Light text on a dark background also works well
 </div>
-</center>
-
 :::
 
 ---
 
 {{< center >}}
 
-# Use high contrast between font and background color
+# Use high contrast between<br>font and background color
 
-<br>
+</br>
 
-::: {.col}
-
-<center>
-<div style="background-color: #FFF; color: #ffef01; padding: 50px; margin: 0px; width: 350px; font-size: 28pt;">
+::: {.col .center}
+<div style="background-color: #FFF; color: #ffef01; padding: 50px; margin: 0 auto; width: 350px; font-size: 28pt;">
 Yellow text on a white background is horrible
 </div>
-</center>
-
 :::
 
-::: {.col}
-
-<center>
-<div style="background-color: #000; color: #0000ff; padding: 50px; margin: 0px; width: 350px; font-size: 28pt;">
+::: {.col .center}
+<div style="background-color: #000; color: #0000ff; padding: 50px; margin: 0 auto; width: 350px; font-size: 28pt;">
 Blue text on a black background is horrible
 </div>
-</center>
-
 :::
 
 ---
@@ -568,19 +488,19 @@ Blue text on a black background is horrible
 
 # Avoid fonts like
 
-<br>
+</br>
 <div style='font-family: "Comic Sans MS"; font-size: 40pt'>Comic Sans</div>
-<br>
+</br>
 <div style='font-family: "Papyrus"; font-size: 40pt'>Papyrus</div>
-<br>
-<br>
+</br>
+</br>
 
 # They make your work look amateurish
 
 ---
 
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # 1 slide, 1 idea
 
@@ -588,36 +508,34 @@ Blue text on a black background is horrible
 
 ---
 
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # Number your slides!
 
 ---
 
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
-<center>
-<img src="images/slide_junk.png">
-</center>
+![](images/slide_junk.png)
 
 ---
 
 {{< center >}}
 
-<br><br><br><br><br><br>
+</br></br></br></br></br></br>
 
 # Example of an acceptable slide footer
 
-# <br><br><br>&darr;
+# </br></br></br>&darr;
 
 <div class="footer-small"><span>Data source: http://somesourceofdata.com &emsp;&emsp; © John Paul Helveston, GWU, Apr. 2021</span></div>
 
 ---
 
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
 
 # If you are in person, consider using handouts<br>(1-2 pages)
 
@@ -630,15 +548,16 @@ Blue text on a black background is horrible
 
 ```{r}
 #| echo: false
-#| output: asis
-agenda(4)
+#| results: asis
+
+agenda(3)
 ```
 
 ---
 
-{{< middle >}}
 {{< inverse >}}
 {{< center >}}
+{{< middle >}}
 
 # What are the first words<br>you should say in a speech?
 
@@ -650,36 +569,34 @@ agenda(4)
 
 # How to start a speech
 
-. . .
-
+::: {.fragment}
 ### 3. With a question that matters to the audience ("Have you ever...?")
+:::
 
-. . .
+::: {.fragment}
+### 2. With a shocking factoid ("In one hour, the sun delivers more energy to Earth than humanity uses in a year...").
+:::
 
-### 2. With a shocking factoid ("There are more people alive today than have ever lived...").
-
-. . .
-
+::: {.fragment}
 ### 1. Tell a story, talk about **people** ("Imagine...")
+:::
 
 ---
 
-{{< bg-color "#000000" >}}
 {{< inverse >}}
-{{< middle >}}
 {{< center >}}
+{{< middle >}}
+{{< bg-color "#000" >}}
 
-<center>
-<img src="images/helveston_talk.png">
-</center>
+![](images/helveston_talk.png)
 
 ---
 
 {{< middle >}}
 
-<center>
-<img src="images/helveston_talk.png" width=300>
-</center>
+::: {.center}
+![](images/helveston_talk.png){width="300"}
+:::
 
 . . .
 
@@ -707,11 +624,13 @@ agenda(4)
 
 ```{r}
 #| echo: false
+
 countdown(
   minutes = 5,
   warn_when = 30,
   update_every = 15,
-  top = 0,
+  top = '0.5em',
+  right = '0.5em',
   font_size = '2em'
 )
 ```
@@ -719,8 +638,8 @@ countdown(
 Brainstorm different strategies for how to start your presentation for your projects:
 
 1. Tell a story, talk about **people** ("Imagine...").
-2. With a shocking factoid.
-3. With a question that matters to the audience.
+2. With a shocking factoid ("In one hour, the sun delivers more energy to Earth than humanity uses in a year...").
+3. With a question that matters to the audience ("Have you...?").
 
 Afterwards, we will go around the room and one person from each team will practice giving their start to their presentation.
 
@@ -728,13 +647,14 @@ Afterwards, we will go around the room and one person from each team will practi
 
 ```{r}
 #| echo: false
-#| output: asis
-agenda(5)
+#| results: asis
+
+agenda(4)
 ```
 
 ---
 
-# [[Final Analysis Reports](https://madd.seas.gwu.edu/2026-Fall/project/6-final-analysis.html) due 12/06<br>(you have 4 days left!)]{.center}
+# [[Final Analysis Reports](https://madd.seas.gwu.edu/2026-Fall/project/6-final-analysis.html) due 12/06<br>(You have 4 days left!)]{.center}
 
 . . .
 
@@ -754,14 +674,17 @@ agenda(5)
 
 ```{r}
 #| eval: false
+
 spelling::spell_check_files("report.qmd")
 ```
 
 ---
 
-# [[Final Presentations](https://madd.seas.gwu.edu/2026-Fall/project/7-final-presentation.html) due 12/08]{.center}
+# [[Final Presentations](https://madd.seas.gwu.edu/2026-Fall/project/7-final-presentation.html) (Slides Due 12/08)]{.center}
 
-<br>
+</br>
 
-- ### We'll watch these during class period on Dec 9
-- ### 6 projects x 10 mins each
+- ### Push your slides to your team repo by 12/08 (any team member can push)
+- ### Final presentations will be held **in-person** on **12/9**
+- **2:30pm - 5:00pm** in **SEH B1270 (Lehman Auditorium)**.
+- ### 5 projects x 10 mins each (strict)
