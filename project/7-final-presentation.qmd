@@ -27,12 +27,7 @@ maxPoints <- rubric %>%
 ```
 
 
-Make a slideshow presentation of your findings in your final report. You may do one of the following: 
-
-- Create a video recording of your presentation and publish it on the web (e.g. via Youtube, Vimeo, etc.).
-- Present your presentation live in class.
-
-We will watch all the presentations together during the period scheduled for the exam.
+Make a slideshow presentation of your findings in your final report and present it live, in person, on December 9. See the [Final Presentations](../class/15-final-presentations.qmd) page for the time and location.
 
 Below is a list of specific items your presentation should include.
 
@@ -43,13 +38,7 @@ Below is a list of specific items your presentation should include.
 - You may use as many slides as you feel helps you communicate your ideas (but keep the 10 minute limit in mind).
 - Your title slide should include the project title, team member names, and the presentation date: December 9, 2026.
 - All slides should be numbered in the bottom-left or bottom-right corners.
-- Review the slide design guidelines discussed in [class](https://madd.seas.gwu.edu/2026-Fall/class/14-communicating-results.html) as a check list when designing your slides.
-
-# 2. Recording strategies
-
-If you choose to record your presentation, I recommend using Zoom. Have someone share their screen showing the slides and talk over the slides while recording the call.
-
-Another option is to use a screen recording program, such as Quicktime (mac only), to record a screen recording on someone talking over the slides, though this may be challenging if not all teammates can be in the same room.
+- Review the slide design guidelines discussed in [class](https://madd.seas.gwu.edu/2026-Fall/class/14-exam-story-telling.html) as a check list when designing your slides.
 
 # 2. Content
 
@@ -65,13 +54,7 @@ Your slides do not need to include the detailed code used to conduct your analys
     - For your market simulation(s), you must show a table showing the attributes used in the simulation(s).
     - Your recommendations based on your findings.
 
-# 4. Publish 
-
-If you recorded a video, publish your video recording on the web (e.g. via Youtube, Vimeo, etc.), then **send a link to the published video in a DM to Professor Helveston on slack.**
-
-Only one team member needs to publish the video.
-
-# 5. Submit
+# 3. Submit
 
 Push your slides (as a pdf, pptx, or qmd -- whatever you used to make them) to your team's repo (`madd-f26/madd-team-<letter>`, where `<letter>` is your team letter), inside the `7-final-presentation/` folder, using GitHub Desktop.
 
