@@ -29,6 +29,8 @@ maxPoints <- rubric %>%
 
 Make a slideshow presentation of your findings in your final report and present it live, in person, on December 9. See the [Final Presentations](../class/15-final-presentations.qmd) page for the time and location.
 
+All teams are expected to attend the **entire** presentation block, not just their own time slot. Plan for as many of your team members as possible to be in the room for the full session, both to watch the other teams present and to answer questions about your own project.
+
 Below is a list of specific items your presentation should include.
 
 # 1. Format
@@ -54,7 +56,19 @@ Your slides do not need to include the detailed code used to conduct your analys
     - For your market simulation(s), you must show a table showing the attributes used in the simulation(s).
     - Your recommendations based on your findings.
 
-# 3. Submit
+# 3. Pre-recorded backup option
+
+Presenting live is the default. If a travel restriction or some other conflict will keep one or more of your teammates from presenting live, your team may pre-record your presentation instead. This is a backup option, not an alternative to showing up, so message Professor Helveston on Slack as soon as you know you'll need it.
+
+If you go this route:
+
+- Your team is still expected to attend the presentation block in person. We'll play your recording live in class during your time slot, and the teammates in the room will answer questions afterward.
+- The recording must follow the same format guidelines above (10 minutes max, and each team member presents at least one slide).
+- Publish the video on the web (e.g. YouTube, Vimeo, etc.; an unlisted link is fine), then **send a link to the published video in a DM to Professor Helveston on Slack by December 8.** Only one team member needs to do this.
+
+To record, I recommend using Zoom. Have someone share their screen showing the slides, and have each person talk over their slides while recording the call. Another option is a screen recording program such as QuickTime (Mac only), though this can be tricky if not all teammates can be in the same room.
+
+# 4. Submit
 
 Push your slides (as a pdf, pptx, or qmd -- whatever you used to make them) to your team's repo (`madd-f26/madd-team-<letter>`, where `<letter>` is your team letter), inside the `7-final-presentation/` folder, using GitHub Desktop.
 
