@@ -26,63 +26,45 @@ execute:
 {{< center >}}
 {{< middle >}}
 
-# Lab-Grown Chicken Consumer Preferences:<br>Exploring Environmental<br>and Animal-Welfare Trade-Offs
+# Aura: What Users Value in<br>a Product Discovery App
 
-## by Luis Bracho, Massimo Mariani, Shannon Zhang, Sami Gebeyehu
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# RFIDinMe: Investigating the use of<br>alternate RFID devices
-
-## by Abdullah, Bogdan, Collin, Jeb
+## by Eunice Vunobolki, Elena Ahmadi, Hannah Hodge,<br>Kyla Rounsoville, and Maddie Wilson
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# Portable Modular Power Bank
+# [ONERING: A Modular Smart Ring for<br>Biometric Health and Access Control](https://www.youtube.com/watch?v=i9LWt4auH0g)
 
-## by Kidist Bekele, Donia Drias, Kaitlyn Frost, Hana Kilani
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# Reusable To-Go with OZZI: A conjoint analysis of OZZI reusable containers in university dining
-
-## by Sai Lekhana Kottiyada, Sri Murari Dachepalli, Jyothika Priyanka Talluri, Ulindala Venkata Nikhil Kumar Reddy
+## by Mansour Alghamdi, Rayyan Hussien,<br>Anjali Kannan, and Eungdap Kim
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# [Cycle Sense: Menstrual Health Tracking](https://www.canva.com/design/DAG6-CfXxck/pwuD-Rmo2q-hYFsu11kWtg/view?utm_content=DAG6-CfXxck&utm_campaign=designshare&utm_medium=link&utm_source=viewer)
+# SweatIQ: A Reusable Sweat and Electrolyte<br>Sensor for Endurance Athletes
 
-## by Marena Marzari, Federica Negron, Diego Farah,<br>Tomas Hache, Sabina Pereira
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# FlexiConnect: A Conjoint Analysis of Consumer Preferences for Flexible Service Plans
-
-## by Harish Kommana, Lakshana Ananthakrishnan Prabhakar, Girish Kumar Naragani,<br>and Samuel Asiedu Boateng
+## by Flavio Coutino, Rumbidzai Paradza,<br>Mavis Matenga, and Aliyoum Fadil Mohamad Nour
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# [Consumer Adoption of Autonomous Robots<br>for Last-Mile Deliveries](https://www.youtube.com/watch?v=cOo4B2JSUC4)
+# TrueSight: Consumer<br>Augmented Reality Glasses
 
-## by Adwoa Darko, Siddharth Kusuma, Sudeep Januga
+## by Leonardo Borchert, Audrey Bartz,<br>Ahmed Jam-Jalloh, and Mitchell Mhuru
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# Smart Urban Living: What Renters Will Pay<br>for Smart Apartment Features
+
+## by Harshit Amar Chhajed, Youssouf Toure, Vladimir Petkovic,<br>Michael Mulugeta Demissie, and Ishita Pallempati
 
 ---
 
