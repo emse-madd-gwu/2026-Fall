@@ -26,6 +26,24 @@ execute:
 {{< center >}}
 {{< middle >}}
 
+# TrueSight: Consumer<br>Augmented Reality Glasses
+
+## by Leonardo Borchert, Audrey Bartz,<br>Ahmed Jam-Jalloh, and Mitchell Mhuru
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# Smart Urban Living: What Renters Will Pay<br>for Smart Apartment Features
+
+## by Harshit Amar Chhajed, Youssouf Toure, Vladimir Petkovic,<br>Michael Mulugeta Demissie, and Ishita Pallempati
+
+---
+
+{{< center >}}
+{{< middle >}}
+
 # Aura: What Users Value in<br>a Product Discovery App
 
 ## by Eunice Vunobolki, Elena Ahmadi, Hannah Hodge,<br>Kyla Rounsoville, and Maddie Wilson
@@ -47,24 +65,6 @@ execute:
 # SweatIQ: A Reusable Sweat and Electrolyte<br>Sensor for Endurance Athletes
 
 ## by Flavio Coutino, Rumbidzai Paradza,<br>Mavis Matenga, and Aliyoum Fadil Mohamad Nour
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# TrueSight: Consumer<br>Augmented Reality Glasses
-
-## by Leonardo Borchert, Audrey Bartz,<br>Ahmed Jam-Jalloh, and Mitchell Mhuru
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# Smart Urban Living: What Renters Will Pay<br>for Smart Apartment Features
-
-## by Harshit Amar Chhajed, Youssouf Toure, Vladimir Petkovic,<br>Michael Mulugeta Demissie, and Ishita Pallempati
 
 ---
 
